@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# CatBoost
+catboost_info/
+
+# Reports / Outputs (if they are generated locally)
+# reports/
